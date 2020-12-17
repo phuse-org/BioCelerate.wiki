@@ -12,42 +12,27 @@ Header table columns:
 *Strain 
 *Phase of Study (our interpretation)
 
- 
-
- 
 
 For individual tables, include all the domain's columns and the following (the query blocks):
 
-Animal age
+*Animal age
+*SEX
+*Control Type  (as in SEND)
+*Route
+*vehicle
+*Species
+*Strain
+*Phase of study (as in SEND)
 
-SEX
+### LB
 
-Control Type  (as in SEND)
+*No unit conversion at this point.
+*Two summary tables: one for numeric results, one for categorical
 
-Route
+Stats to include:
+*97.5 percentile
+*2.5 percentile
 
-vehicle
+*Compute mean of each animal before creating table so N is count of animals. We will then report mean of means.
 
-Species
-
-Strain
-
-Phase of study (as in SEND)
-
- 
-
----------------- LB
-
-No unit conversion at this point.
-
-Two summary tables: one for numeric results, one for categorical
-
-97.5 percentile
-
-2.5 percentile
-
-Compute mean of each animal before creating table so N is count of animals. We will then report mean of means.
-
- 
-
-categorical results - like MI
+*Display categorical results like MI
